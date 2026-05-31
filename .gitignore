@@ -1,0 +1,17 @@
+# Editor configurations (Local environment specifications)
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS generated files (System noise)
+.DS_Store
+Thumbs.db
+
+# Future dependencies (Node modules when we integrate TS compilation tools)
+node_modules/
+dist/
+build/
